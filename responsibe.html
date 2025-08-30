@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            border: 1px solid skyblue;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+        .img-con{
+                display: flex;  
+        }
+        .img-con div{ width: 50%;}
+       .img-con img{ width: 100%;}
+        @media  screen and (max-width: 576px) {
+            .img-con{ flex-direction: column;}
+            .img-con div{ width: 100%;}
+        }
+    </style>
+</head>
+<body>
+    <h2>Responsibe website</h2>
+    <header>
+        <ol>
+            <li>viweport meta tag</li>
+            <li>CSS Relative Unit</li>
+            <li> body max width horizontal center align</li>
+            <li> image fluid</li>
+            <li> two column flex and use media query with flwx direcation cilumn</li>
+            <li> multi column: grid layout</li>
+            <li> meny responsibe: need java scprit</li>
+        </ol>
+    </header>
+    <main>
+       <div class="img-con">
+         <div><img src="/img/1.jpeg" alt=""> </div>
+        <div><img src="/img/2.jpeg" alt=""></div>
+       </div>
+    </main>
+</body>
+</html>

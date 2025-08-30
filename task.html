@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .contant{
+       display: flex;
+       gap: 30px;
+       }
+       
+       .img-1{
+         width: 400px;
+         height: 500px;
+       } 
+       .img-2{
+         width: 700px;
+         height: 500px;
+       } 
+       @media screen and ( max-width 576px){
+          .img-con{ flex-direction: column;}
+            .img-con div{ width: 100%;}
+       } 
+       </style>
+</head>
+<body>
+    <div class="contant">
+        <div class="img-con"> 
+             <img class="img-1" src="/img/img-1.jpg" alt=""> 
+              <img class="img-2" src="/img/img-2.jpg" alt="">
+             </div>
+        
+    </div>
+    
+</body>
+</html>
